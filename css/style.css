@@ -1,0 +1,76 @@
+
+.hello {
+  background-color: #000000;
+  
+  display: flex;
+  justify-content: space-between;
+
+  margin-left: 20;
+  padding: 15px 30px;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+.container {
+  background-color
+}
+
+body {
+
+}
+
+.n {
+  background-color: rgb(255, 252, 248);
+  padding-top: 6%;
+  padding-bottom: 6%;
+}
+
+.container {
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  background-color: rgb(255, 252, 248);
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+
+}
+
+
+.i {
+  padding: 20px;
+  background-color: rgb(255, 252, 248);
+  border-radius: 10px;
+  margin-top: 10px;
+
+  border: solid;
+}
+
+a{ margin-left: 50;}
+
+body{ background-color: rgb(255, 252, 248);}
+
+button{ background-color: white; 
+color: dodgerblue; border-color: dodgerblue;
+padding: 1%; border-radius: 10%;}
+
+
+input{ padding: 0.5%;
+
+background-color: dodgerblue;
+border-radius: 10%;
+border: none;
+color: white;
+margin-left: 45%;
+
+
+}
+
+
+
+
+
